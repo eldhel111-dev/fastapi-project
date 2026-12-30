@@ -5,6 +5,7 @@ router = APIRouter(prefix="/items", tags=["상품"])
 
 # =====================================
 # 경로 데코레이터
+# http://localhost:8000/items/{item_id}
 # http://127.0.0.1:8000/items/123
 # 쿼리 매개 변수 q: query
 # http://127.0.0.1:8000/items/123?q=abc&price=20000
